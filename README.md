@@ -15,7 +15,7 @@ The target column is `Churn`. About 26.5% of customers in the data left.
 
 ## Files
 
-- `churn_analysis.py` - the whole analysis in one script
+- `Churn_Analysis.ipynb` - the whole analysis in notebook
 - `Telco-Customer-Churn.csv` - the dataset
 - `requirements.txt` - libraries needed
 - `results.json` - numbers used in the report (created when the script runs)
